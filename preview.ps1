@@ -16,3 +16,9 @@ git commit -m "preview: $slug $ts" 2>$null
 git push -u origin $br
 
 Write-Host "[OK] Branch '$br' gönderildi. Vercel preview URL'i oluşacak." -ForegroundColor Green
+
+# Vercel Deployments sayfasını otomatik aç (senin proje yolu)
+start "https://vercel.com/pantedariks-projects/mvpgaraj/deployments"
+
+Write-Host "`n[OK] Preview branch pushlandı. Vercel'de build durumunu izleyip 'Visit' ile aç." -ForegroundColor Green
+pause
