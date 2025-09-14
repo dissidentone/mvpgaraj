@@ -36,7 +36,7 @@ function Logo() {
           MVP <span className="text-rose-600">GARAJ</span>
         </div>
         <div className="text-[10px] tracking-[0.18em] uppercase text-zinc-500">
-          Bakım · Onarım · Performans
+         Kaliteli · Hızlı · Bakım · Onarım · Performans
         </div>
       </div>
     </div>
@@ -113,7 +113,7 @@ export default function App() {
   ];
   const primary = people[0]; // Header CTA
 
-  const hoursText = "Hafta içi 09:00–18:00 • Cumartesi-Pazar 12:00–18:00 ";
+  const hoursText = "Hafta içi 10:00–18:00 • Cumartesi-Pazar 11:00–18:00 ";
   const whatsappLink = `https://wa.me/${primary.wa}?text=Merhaba%20MVP%20Garaj,%20randevu%20almak%20istiyorum.`;
 
   return (
@@ -141,7 +141,7 @@ export default function App() {
       <section className="mx-auto max-w-6xl px-4 pt-10 pb-8 grid md:grid-cols-2 gap-8 items-center">
         <div>
           <h1 className="text-3xl md:text-5xl font-black leading-tight">
-            MVP Garaj: <span className="text-rose-600">Kurye ve Scooter</span> için hızlı, garantili bakım
+            MVP Garaj: <span className="text-rose-600">Kuryeler ve Scooterlar</span> İçin Hızlı, Kaliteli Bakım & Onarım & Çözüm
           </h1>
         </div>
 
